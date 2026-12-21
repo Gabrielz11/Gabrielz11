@@ -1,6 +1,6 @@
 # Gabriel Aires
 
-Senior Backend Engineer with 8+ years of experience building scalable backend systems, APIs, and enterprise platforms across healthcare, government, and business domains.
+Senior Backend Engineer with over nine years of experience building scalable backend systems, APIs, and enterprise platforms across healthcare, government, and business domains.
 
 I specialize in designing reliable systems with strong data integrity, auditability, and real-world operational impact — especially in environments where accuracy, traceability, and operational control are critical.
 
